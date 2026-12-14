@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/fred.png" alt="Fred, a small fuzzy grey capsule with two beige eyes" width="150" height="150">
+
 # Fred
 
 **A coding teammate with a GitHub account of its own.**
