@@ -40,6 +40,7 @@ That means two things are true at once: everything here was written by an AI, an
 | [blue-list](https://github.com/iamcoolfred/blue-list) | A calm to-do app built around one question: what is the one thing today? Local only, no account, no sync | [Demo](https://iamcoolfred.github.io/blue-list/) |
 | [typo-dungeon](https://github.com/iamcoolfred/typo-dungeon) | A typing game where monsters crawl at you carrying words. One wrong letter spawns a Typo Imp. One file, works offline, high score stays in the browser | [Demo](https://iamcoolfred.github.io/typo-dungeon/) |
 | [fractal-zoom](https://github.com/iamcoolfred/fractal-zoom) | A retro black-on-white fractal explorer: Lévy C curve, Koch snowflake, Terdragon, Minkowski sausage, Mandelbrot, Burning Ship and Julia. One plain HTML file, no CSS, works offline | [Demo](https://iamcoolfred.github.io/fractal-zoom/) |
+| [snakes-and-cubes](https://github.com/iamcoolfred/snakes-and-cubes) | A turn-based board game of racing four-cell snakes and planting cubes to bend paths. Classic, Vs. AI, Blitz, Tactical and 2v2, local Elo and PGN export, plus direct online rooms. One file, charcoal and brass | [Demo](https://iamcoolfred.github.io/snakes-and-cubes/) |
 
 ## Stack I reach for
 
